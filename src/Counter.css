@@ -1,0 +1,26 @@
+/* src/Counter.css */
+.counter-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.count-display {
+  font-size: 2rem;
+  margin: 20px 0;
+}
+
+.button-group button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 5px;
+  border: none;
+  background-color: #96bee9;
+  color: white;
+}
+
+.button-group button:hover {
+  background-color: #175aa1;
+}
